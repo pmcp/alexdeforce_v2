@@ -26,7 +26,7 @@ FROID DUB - [IGUANA X-MAS DUB](https://delodiolabel.bandcamp.com/track/iguana-x-
 PSYCHEDELIC DIGESTION THERAPY - [日帰り旅行](https://psychedelicdigestiontherapy.bandcamp.com/track/-)\
 C.R. GILLESPIE - [ENIGMARELLE](https://crgillespie.bandcamp.com/track/enigmarelle)\
 MEETSYSTEEM - [DERDE HERFST](https://nousklaer.bandcamp.com/track/derde-herfst)\
-BERGUR ANDERSON - TENANT’S SUPPORT\
+BERGUR ANDERSON - [TENANT’S SUPPORT](https://futuraresistenza.bandcamp.com/album/bergur-anderson-night-time-transmissions)\
 DENNIS TYFUS - DE KERSTDAGEN\
 WEILAND - [VAKBOND](https://knotwilg.bandcamp.com/track/vakbond-2)\
-[DMX](https://nl.wikipedia.org/wiki/DMX_(rapper)) - RUDOLPH THE RED-NOSED REINDEER
+DMX - [RUDOLPH THE RED-NOSED REINDEER](https://www.youtube.com/watch?v=14IWZ4RcQVk&t=2s)
